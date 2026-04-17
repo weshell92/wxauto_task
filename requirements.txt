@@ -1,0 +1,9 @@
+playwright>=1.43.0
+uiautomation>=2.0.20
+pywin32>=306
+mss>=9.0.1
+opencv-python>=4.9.0.80
+numpy>=1.26.0
+pillow>=10.2.0
+qrcode>=7.4.2
+rich>=13.7.1
